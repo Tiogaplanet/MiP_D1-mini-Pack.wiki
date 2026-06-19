@@ -1,4 +1,4 @@
-Welcome to the MiP_D1-mini-Pack wiki!
+Welcome to the MiP D1 mini pack wiki.
 
 ## Required Reading
 Ninety-five percent of what you need to know to install the Mip D1 mini pack can be learned by reading Sparkfun's guide, [Hacking the MiP - ProMini Pack](https://learn.sparkfun.com/tutorials/hacking-the-mip---promini-pack/all).
