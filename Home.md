@@ -23,6 +23,9 @@ Check out these excellent guides, too.
    * 2x female headers, 8-pin.
    * Right-angle female pin header, 2-pin, optional for the debugging port.
 * An FTDI adapter, optional for the debugging port.
+* 3x [screws](https://www.sparkfun.com/products/13227) (M3 x 12mm)
+* 3x [screws](https://www.sparkfun.com/products/10452?_ga=2.199460264.746721713.1533932589-1633735619.1527506293) (1/2", 4-40)
+* 3x [nuts](https://www.sparkfun.com/products/10454?_ga=2.4976437.746721713.1533932589-1633735619.1527506293) (4-40)
 
 ## Assembly
 Prior to following the instructions in Sparkfun's guide, you must solder your own components to the MPU: D1 mini.  All parts are listed above and are through-hole components and easy for the beginner to solder.
