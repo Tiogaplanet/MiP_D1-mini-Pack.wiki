@@ -5,14 +5,15 @@ Here you will find the installation instructions for the MiP Power Up: D1 mini a
 Table of contents
 1. [Required reading](#required-reading)
 1. [Parts](#parts)
-2. [Limitations](#limitations)
-3. [Connecting the hardware](#connecting-the-hardware)
-4. [Blink](#blink)
+2. [Assembly](#assembly)
 5. [Next steps](#next-steps)
-
 
 ## Required Reading
 Ninety-five percent of what you need to know to install the Mip D1 mini pack can be learned by reading Sparkfun's guide, [Hacking the MiP - ProMini Pack](https://learn.sparkfun.com/tutorials/hacking-the-mip---promini-pack/all).  The MPU is based on Sparkfun's original ProMini Pack and installation is nearly identical.
+
+Check out these excellent guides, too.
+* Macetech's [Quick tear-down guide](http://macetech.com/blog/node/126).
+* Adamgreen's post, [What's inside my MiP](https://github.com/adamgreen/MiP#whats-inside-my-mip).
 
 ## Parts
 * [4-pin ZH JST connector with wires](https://www.amazon.com/gp/product/B06XYNBPN5/ref=oh_aui_search_detailpage?ie=UTF8&psc=1).
@@ -27,3 +28,6 @@ Ninety-five percent of what you need to know to install the Mip D1 mini pack can
 Prior to following the instructions in Sparkfun's guide, you must solder your own components to the MPU: D1 mini.  All parts are listed above and are through-hole components and easy for the beginner to solder.
 
 Once everthing is soldered up, follow Sparkfun's guide, remembering to reinstall MiP's arms.
+
+## Next steps
+Visit the [MPU: D1 mini library](https://github.com/Tiogaplanet/MPU_D1_mini_lib) to download and install the board's supportin Arduino IDE library.
