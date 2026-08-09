@@ -1,4 +1,4 @@
-Here you will find the installation instructions for the MiP Power Up: D1 mini.  The MiP Power Up, or MPU, is a custom circuit board to adapt the Wemos D1 mini and clones to the serial port on a WowWee Labs MiP robot, adding Internet connectivity.
+Here you will find the installation instructions for the MiP Power Up - D1 mini.  The MiP Power Up (MPU) is a custom circuit board that adapts the Wemos D1 mini and clones to the serial port of a WowWee Labs MiP robot, adding Internet connectivity.
 
 Table of contents
 1. [Required reading](#required-reading)
@@ -7,7 +7,7 @@ Table of contents
 5. [Next steps](#next-steps)
 
 ## Required Reading
-Ninety-five percent of what you need to know to install the MPU can be learned by reading Sparkfun's guide, [Hacking the MiP - ProMini Pack](https://learn.sparkfun.com/tutorials/hacking-the-mip---promini-pack/all).  The MPU is based on Sparkfun's original ProMini Pack and installation is nearly identical.
+Ninety-five percent of what you need to know to install the MPU can be learned by reading Sparkfun's guide, [Hacking the MiP - ProMini Pack](https://learn.sparkfun.com/tutorials/hacking-the-mip---promini-pack/all).  The MPU is based on Sparkfun's original ProMini Pack, and installation is nearly identical.
 
 Check out these excellent guides, too.
 * Macetech's [Quick tear-down guide](http://macetech.com/blog/node/126).
@@ -26,9 +26,9 @@ Check out these excellent guides, too.
 * 3x [screws](https://www.sparkfun.com/products/13227) (M3 x 12mm) to install the assembled MPU and battery pack in MiP.
 
 ## Assembly
-Prior to following the instructions in Sparkfun's guide, you must solder your own components to the MPU.  All parts are listed above, are through-hole components, and are easy for the beginner to solder.
+Before following the instructions in SparkFun's guide, you must solder your own components onto the MPU.  All parts listed above are through-hole components and are easy for beginners to solder.
 
-Once everything is soldered up, follow Sparkfun's guide, remembering to reinstall MiP's arms.
+Once everything is soldered, follow SparkFun's guide, remembering to reinstall MiP's arms.
 
 ## Next steps
 Visit the [MPU: D1 mini library](https://github.com/Tiogaplanet/MPU_D1_mini_lib) to download and install the board's supporting Arduino IDE library.
